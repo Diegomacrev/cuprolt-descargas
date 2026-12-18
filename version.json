@@ -1,0 +1,23 @@
+{
+  "_ayuda": "Al publicar una versión nueva, sube aquí su número (y la nota). Las apps con un número menor mostrarán el botón Actualizar.",
+  "windows": {
+    "version": "1.0.0",
+    "notas": "",
+    "url": "https://github.com/Diegomacrev/cuprolt-descargas/releases/latest/download/Cuprolt-Windows.exe"
+  },
+  "mac": {
+    "version": "1.0",
+    "notas": "",
+    "url": "https://github.com/Diegomacrev/cuprolt-descargas/releases/latest/download/Cuprolt-Mac.dmg"
+  },
+  "android": {
+    "version": "1.0",
+    "notas": "",
+    "url": "https://kesvanpvrgbamsdsgcdl.supabase.co/storage/v1/object/public/descargas/Cuprolt-Android.apk?download=Cuprolt-Android.apk"
+  },
+  "ios": {
+    "version": "1.0",
+    "notas": "",
+    "url": ""
+  }
+}
